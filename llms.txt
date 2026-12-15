@@ -40,6 +40,14 @@ La cuota incluye la web online todo el año, seguridad, copias de respaldo, hast
 - [¿Cuánto cuesta una página web en Argentina en 2026?](https://logicawebs.com.ar/cuanto-cuesta-una-pagina-web/): guía con precios reales de hacerla uno mismo (Wix, Tiendanube), con un freelancer, con una agencia o con LógIcA.
 - [Tienda online con MercadoPago](https://logicawebs.com.ar/tienda-online/): qué incluye el plan Tienda, cómo funciona y ejemplos reales.
 
+## Páginas por rubro (casos reales)
+
+- [Página web para criadero de perros](https://logicawebs.com.ar/pagina-web-para-criadero-de-perros/): Página web para criaderos y afijos: galería de cachorros por camada, lista de espera online, testimonios de familias y certificación a la vista. Mirá el caso real de Woods Puppys.
+- [Catálogo online para vender en cuotas](https://logicawebs.com.ar/catalogo-online-para-vender-en-cuotas/): Catálogo online para negocios que venden en cuotas semanales: cada producto con su precio de contado y sus planes de cuotas, link directo para mandar por WhatsApp y panel para el dueño y los promotores.
+- [Página web para iglesias](https://logicawebs.com.ar/pagina-web-para-iglesia/): Página web para iglesias: horarios de reunión, primera visita, ministerios, prédicas, eventos, aviso de transmisión en vivo y donaciones, con un panel para cargar eventos. Mirá el caso real de Manantial de Bendiciones.
+- [Tienda online para verdulería](https://logicawebs.com.ar/tienda-online-para-verduleria/): Tienda online para verdulerías y almacenes naturales: catálogo con los cajones del día, carrito, pedido por WhatsApp, envío a domicilio y pago con efectivo, Cuenta DNI o Mercado Pago. Mirá el caso real de La Buena Semilla.
+- [Sistema de puntos para comercios de barrio](https://logicawebs.com.ar/sistema-de-puntos-para-comercios/): Programa de puntos para comercios de barrio: los vecinos se suscriben con Mercado Pago, suman puntos en cada compra y los canjean en el mismo comercio. Carnet con QR, panel para cada comercio y vidriera de premios. Caso real: Red Más Puntos.
+
 ## Trabajos
 
 - [Red Más Puntos](https://redmaspuntos.com/): red de puntos por suscripción para comercios del barrio, con Mercado Pago, carnet QR y panel propio.

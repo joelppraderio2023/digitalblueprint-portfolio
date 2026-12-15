@@ -358,24 +358,9 @@
 
     .chat-wrap { position: relative; max-width: 410px; width: 100%; justify-self: center; }
     .chat { background: var(--cream); color: var(--black); border: var(--b); border-radius: 22px; box-shadow: 10px 10px 0 var(--black); overflow: hidden; }
-    .chat-top { display: flex; align-items: center; gap: 10px; padding: 12px 14px; background: var(--pink); border-bottom: var(--b); }
-    .chat-top .av { width: 38px; height: 38px; border-radius: 50%; background: var(--lime); border: var(--b); display: grid; place-items: center; font-size: 18px; flex-shrink: 0; }
-    .chat-top b { font-size: 16px; display: block; line-height: 1.1; white-space: nowrap; }
-    .chat-top .on { font-size: 11px; display: flex; align-items: center; gap: 5px; }
-    .chat-top .on::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: #16A34A; border: 1px solid var(--black); }
-    .biz { margin-left: auto; background: #fff; border: 2px solid var(--black); border-radius: 100px; padding: 3px 9px; white-space: nowrap; font-size: 11px; }
-    .chat-body { height: 290px; padding: 14px; display: flex; flex-direction: column; justify-content: flex-end; gap: 8px; overflow: hidden;
-      -webkit-mask-image: linear-gradient(transparent, #000 40px); mask-image: linear-gradient(transparent, #000 40px); transition: opacity .35s; }
-    .msg { max-width: 85%; padding: 9px 13px; font-size: 15px; line-height: 1.35; border: 2px solid var(--black); border-radius: 16px; animation: pop .35s cubic-bezier(.3,1.6,.6,1) both; }
-    .msg.u { align-self: flex-end; background: var(--blue); color: #fff; border-bottom-right-radius: 4px; }
-    .msg.b { align-self: flex-start; background: #fff; border-bottom-left-radius: 4px; }
-    .typing { display: inline-flex; gap: 4px; padding: 13px 14px; }
-    .typing i { width: 7px; height: 7px; border-radius: 50%; background: var(--black); animation: dot 1s infinite; }
-    .typing i:nth-child(2) { animation-delay: .15s; } .typing i:nth-child(3) { animation-delay: .3s; }
-    @keyframes pop { from { opacity: 0; transform: scale(.8) translateY(8px); } }
-    @keyframes dot { 30% { transform: translateY(-4px); } }
-    .chat-input { display: flex; justify-content: space-between; align-items: center; margin: 0 12px 12px; padding: 10px 14px; border: 2px solid var(--black); border-radius: 100px; background: #fff; font-size: 14px; color: #666; }
-    .chat-input span { color: var(--blue); font-weight: 800; }
+    .chat-real { height: 470px; }
+    .chat-fallback { padding: 24px; font-weight: 700; }
+    .chat-fallback a { text-decoration: underline; }
     .chat-note { text-align: center; margin-top: 18px; color: rgba(255,255,255,.8); }
     .sticker { position: absolute; top: 42%; left: -40px; width: 84px; height: 84px; border-radius: 50%; background: var(--lime); border: var(--b);
       display: grid; place-items: center; text-align: center; font-weight: 800; font-size: 15px; line-height: 1; color: var(--black);
@@ -669,12 +654,10 @@
     </div>
     <div class="chat-wrap" id="demo-chat">
       <div class="sticker" aria-hidden="true">IA<br>24/7</div>
-      <div class="chat" aria-hidden="true">
-        <div class="chat-top"><div class="av">IA</div><div><b>Asistente IA</b><span class="on mono">en línea</span></div><span class="biz mono" id="chatBiz">Electro · cuotas</span></div>
-        <div class="chat-body" id="chatBody"></div>
-        <div class="chat-input">Escribí tu consulta… <span>➤</span></div>
+      <div class="chat chat-real" id="asistente">
+        <p class="chat-fallback">¿Tenés una consulta? <a href="https://wa.me/5491127165767?text=Hola%21%20Vi%20tu%20web%20y%20tengo%20una%20consulta." target="_blank" rel="noopener noreferrer">Escribinos por WhatsApp</a></p>
       </div>
-      <p class="chat-note mono">Ejemplo de cómo atiende tu asistente</p>
+      <p class="chat-note mono">Probalo: así atiende el asistente (demo)</p>
     </div>
   </div>
 </header>
@@ -1011,31 +994,6 @@
     mnav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => set(false)));
   })();
 
-  // ── Chat IA de ejemplo: conversaciones que rotan por rubro ──
-  (function(){
-    const body = document.getElementById('chatBody'), biz = document.getElementById('chatBiz');
-    const CHATS = [
-      ['Electro · cuotas', [['u','¡Hola! ¿Tienen la heladera no frost? ¿En cuántas cuotas?'],['b','¡Hola! Sí 🙌 Sale $32.000 por semana en 12 cuotas, sin tarjeta.'],['b','¿Querés que te la reserve?'],['u','Dale, sí'],['b','Listo ✅ Te paso con Juan para coordinar la entrega.']]],
-      ['Peluquería · turnos', [['u','Hola, ¿tenés turno para corte el sábado?'],['b','¡Hola! El sábado tengo 10:30 y 16:00 ✂️ ¿Cuál te queda mejor?'],['u','10:30'],['b','Agendado ✅ Sábado 10:30. ¡Te esperamos!']]],
-      ['Verdulería · delivery', [['u','¿Hacen envíos a Martínez?'],['b','¡Sí! 🛵 Hoy entregamos de 17 a 20 hs.'],['u','Genial, quiero hacer un pedido'],['b','¡Buenísimo! Te paso el catálogo para que elijas 👇']]]
-    ];
-    const add = (w, h) => { const d = document.createElement('div'); d.className = 'msg ' + w; d.innerHTML = h; body.appendChild(d); return d; };
-    if (matchMedia('(prefers-reduced-motion: reduce)').matches) { CHATS[0][1].forEach(([w,t]) => add(w,t)); return; }
-    const wait = ms => new Promise(r => setTimeout(r, ms));
-    let visible = false;
-    new IntersectionObserver(([e]) => { visible = e.isIntersecting; }).observe(body);
-    const whenVisible = async () => { while (!visible || document.hidden) await wait(400); };
-    (async () => { for (let i = 0; ; i = (i+1) % CHATS.length) {
-      biz.textContent = CHATS[i][0]; body.innerHTML = ''; body.style.opacity = 1; await wait(500);
-      for (const [w,t] of CHATS[i][1]) {
-        await whenVisible();
-        if (w === 'b') { const ty = add('b typing','<i></i><i></i><i></i>'); await wait(900); ty.remove(); } else await wait(700);
-        add(w,t);
-      }
-      await wait(3200); body.style.opacity = 0; await wait(400);
-    }})();
-  })();
-
   // ── Logo animado: las letras se apagan y la I y la A se juntan formando "IA" ──
   // Lo usan la franja de marca (en loop) y el logo del menú (una pasada a la vez)
   function animarIA(logo, { duration, iterations, color }) {
@@ -1148,5 +1106,6 @@
     render();
   })();
 </script>
+<script src="https://digitalblueprint-asistente.joelpgaming2023.workers.dev/widget.js" data-negocio="digitalblueprint" data-tema="brutal" data-modo="inline" data-destino="#asistente" defer></script>
 </body>
 </html>

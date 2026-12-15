@@ -14,6 +14,5 @@ Disallow: /generate-og-image.js
 Disallow: /take-mobile-shots.js
 Disallow: /take-screenshots.js
 Disallow: /take-section-screenshots.js
-Disallow: /fetch-instagram.js
 
 Sitemap: https://logicawebs.com.ar/sitemap.xml

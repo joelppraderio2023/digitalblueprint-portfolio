@@ -358,7 +358,7 @@
 
     .chat-wrap { position: relative; max-width: 410px; width: 100%; justify-self: center; }
     .chat { background: var(--cream); color: var(--black); border: var(--b); border-radius: 22px; box-shadow: 10px 10px 0 var(--black); overflow: hidden; }
-    .chat-real { height: 470px; }
+    .chat-real { height: 580px; }
     .chat-fallback { padding: 24px; font-weight: 700; }
     .chat-fallback a { text-decoration: underline; }
     .chat-note { text-align: center; margin-top: 18px; color: rgba(255,255,255,.8); }
@@ -602,7 +602,8 @@
       footer .wrap { grid-template-columns: auto 1fr auto; align-items: center; }
       .foot-links { justify-content: center; }
       .wa-float { display: grid; place-items: center; position: fixed; right: 22px; bottom: 22px; z-index: 50; width: 62px; height: 62px; border-radius: 50%;
-        background: var(--wa); color: var(--black); border: var(--b); box-shadow: 4px 4px 0 var(--black); transition: transform .15s; }
+        background: var(--wa); color: var(--black); border: var(--b); box-shadow: 4px 4px 0 var(--black); transition: transform .15s, opacity .2s, visibility .2s; }
+      .wa-float:not(.show) { opacity: 0; visibility: hidden; }
       .wa-float:hover { transform: translate(-2px,-2px) rotate(-8deg); }
       .wa-float .ico-wa { width: 30px; height: 30px; }
     }
@@ -653,7 +654,6 @@
       </div>
     </div>
     <div class="chat-wrap" id="demo-chat">
-      <div class="sticker" aria-hidden="true">IA<br>24/7</div>
       <div class="chat chat-real" id="asistente">
         <p class="chat-fallback">¿Tenés una consulta? <a href="https://wa.me/5491127165767?text=Hola%21%20Vi%20tu%20web%20y%20tengo%20una%20consulta." target="_blank" rel="noopener noreferrer">Escribinos por WhatsApp</a></p>
       </div>
@@ -1050,7 +1050,8 @@
     const bar = document.getElementById('stickyCta');
     const hero = document.querySelector('.hero'), contacto = document.getElementById('contacto');
     let pastHero = false, atContact = false;
-    const upd = () => bar.classList.toggle('show', pastHero && !atContact);
+    const wa = document.querySelector('.wa-float');
+    const upd = () => { bar.classList.toggle('show', pastHero && !atContact); wa.classList.toggle('show', pastHero && !atContact); };
     new IntersectionObserver(([e]) => { pastHero = !e.isIntersecting; upd(); }).observe(hero);
     new IntersectionObserver(([e]) => { atContact = e.isIntersecting; upd(); }).observe(contacto);
   })();

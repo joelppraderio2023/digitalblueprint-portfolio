@@ -2,23 +2,12 @@ const { chromium } = require('C:/Users/Joel_&_Brenchus/Desktop/portfolio/wood pu
 const path = require('path');
 
 const SITES = [
+  { name: 'red-mas-puntos', url: 'https://redmaspuntos.com/', width: 1280, waitFor: 3000 },
   {
     name: 'woods-puppys',
     url: 'https://woodspuppys.com.ar/',
     width: 1280,
     waitFor: 2500,
-  },
-  {
-    name: 'mf-tramites',
-    url: 'https://joelppraderio2023.github.io/mf-tramites-vehiculares/',
-    width: 1280,
-    waitFor: 2500,
-  },
-  {
-    name: 'silvia-fotografia',
-    url: 'file:///C:/Users/Joel_%26_Brenchus/Desktop/portfolio/fotografia%20silvia/kit-instagram-web/index.html',
-    width: 1280,
-    waitFor: 1500,
   },
   {
     name: 'la-buena-semilla',
@@ -29,20 +18,8 @@ const SITES = [
     fallbackLocal: true,
   },
   {
-    name: 'owen-house',
-    url: 'https://owen-house-criadero.pages.dev/',
-    width: 1280,
-    waitFor: 3000,
-  },
-  {
     name: 'manantial-de-bendiciones',
     url: 'https://www.manantialsanisidro.org/',
-    width: 1280,
-    waitFor: 3000,
-  },
-  {
-    name: 'ayelen-productos-capilares',
-    url: 'https://ayelen-productos-capilares.pages.dev/',
     width: 1280,
     waitFor: 3000,
   },

@@ -40,14 +40,11 @@ La cuota incluye la web online todo el año, seguridad, copias de respaldo, hast
 
 ## Trabajos
 
+- [Red Más Puntos](https://redmaspuntos.com/): red de puntos por suscripción para comercios del barrio, con Mercado Pago, carnet QR y panel propio.
 - [Woods Puppys](https://woodspuppys.com.ar/): criadero de Dachshund Mini.
 - [Electro Red](https://electroredcuotas.com.ar/): catálogo de electrodomésticos en cuotas semanales con panel propio.
 - [Manantial de Bendiciones](https://www.manantialsanisidro.org/): iglesia en San Isidro.
 - [La Buena Semilla](https://buenasemilla.com.ar/): verdulería con tienda online en San Martín.
-- [Silvia Gómez Fotografía](https://silvia-gomez-fotografia.pages.dev/): fotografía de eventos.
-- [Owen House](https://owen-house-criadero.pages.dev/): criadero de American Bully y Dachshund.
-- [Ayelén Productos Capilares](https://ayelen-productos-capilares.pages.dev/): catálogo de productos.
-- [MF Trámites Vehiculares](https://joelppraderio2023.github.io/mf-tramites-vehiculares/): gestoría del automotor.
 
 ## Contacto
 

@@ -12,12 +12,6 @@ const SITES = [
     count: 4,
   },
   {
-    name: 'silvia-fotografia',
-    url: 'file:///C:/Users/Joel_%26_Brenchus/Desktop/portfolio/fotografia%20silvia/kit-instagram-web/index.html',
-    waitFor: 1500,
-    count: 4,
-  },
-  {
     name: 'la-buena-semilla',
     url: 'https://buenasemilla.com.ar/',
     waitFor: 3000,

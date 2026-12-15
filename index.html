@@ -344,7 +344,7 @@
     .chip { display: inline-flex; gap: 8px; align-items: center; background: var(--black); color: var(--lime); padding: 8px 14px; border-radius: 100px; }
     .chip i { width: 8px; height: 8px; border-radius: 50%; background: var(--lime); animation: blink 1.4s infinite; }
     @keyframes blink { 50% { opacity: .3; } }
-    h1 { font-weight: 800; font-size: clamp(2.9rem, 13vw, 6.6rem); line-height: .88; letter-spacing: -.05em; margin: 0 0 22px; }
+    h1 { font-weight: 800; font-size: clamp(2.9rem, 13vw, 6.6rem); line-height: .9; letter-spacing: -.035em; margin: 0 0 22px; }
     h1 .kw { display: flex; width: fit-content; margin-bottom: 20px; font-weight: 500; line-height: 1.2; }
     h1 .hl { color: var(--black); background: var(--lime); padding: 0 .12em; border: var(--b); border-radius: .14em; display: inline-block; transform: rotate(-2deg); box-shadow: var(--sh); }
     h1 .out { color: transparent; -webkit-text-stroke: 2px #fff; }
@@ -398,16 +398,16 @@
 
     /* SECCIONES */
     section { padding: 64px 0; }
-    .h2 { font-weight: 800; font-size: clamp(2.3rem, 10vw, 5rem); line-height: .92; letter-spacing: -.045em; margin: 12px 0 14px; }
+    .h2 { font-weight: 800; font-size: clamp(2.3rem, 10vw, 5rem); line-height: .95; letter-spacing: -.03em; margin: 0 0 14px; text-wrap: balance; }
     .h2 em { font-style: normal; background: var(--pink); padding: 0 .1em; border: var(--b); border-radius: .12em; display: inline-block; }
     .sub { font-size: 18px; max-width: 48ch; margin-bottom: 30px; }
     .card { background: #fff; border: var(--b); border-radius: 22px; box-shadow: var(--sh); padding: 24px 22px; position: relative; transition: transform .2s, box-shadow .2s; }
     .c-lime { background: var(--lime); } .c-pink { background: var(--pink); } .c-blue { background: var(--blue); color: #fff; }
-    .badge { position: absolute; top: -14px; right: 16px; background: var(--black); color: var(--lime); padding: 5px 12px; border-radius: 100px; transform: rotate(4deg); }
+    .badge { position: absolute; top: -14px; right: 16px; background: var(--black); color: var(--lime); padding: 5px 12px; border-radius: 100px; }
 
     /* servicios */
     .grid3 { display: grid; gap: 22px; }
-    .svc .card:hover { transform: translate(-3px,-3px) rotate(-.5deg); box-shadow: 10px 10px 0 var(--black); }
+    .svc .card:hover { transform: translate(-3px,-3px); box-shadow: 10px 10px 0 var(--black); }
     .svc .ico { font-size: 34px; }
     .svc h3 { font-weight: 800; font-size: 26px; letter-spacing: -.03em; margin: 12px 0 8px; line-height: 1; }
     .ticks { list-style: none; margin-top: 12px; display: grid; gap: 6px; }
@@ -417,8 +417,7 @@
     /* trabajos */
     .works { display: grid; gap: 24px; }
     .work { padding: 0; overflow: hidden; display: flex; flex-direction: column; }
-    .work:nth-child(odd) { transform: rotate(-.6deg); } .work:nth-child(even) { transform: rotate(.6deg); }
-    .work:hover { transform: rotate(0) translate(-3px,-3px); box-shadow: 10px 10px 0 var(--black); }
+        .work:hover { transform: translate(-3px,-3px); box-shadow: 10px 10px 0 var(--black); }
     .shot { aspect-ratio: 16/10; border-bottom: var(--b); overflow: hidden; background: #eee; }
     .shot img { width: 100%; height: 100%; object-fit: cover; object-position: top; transition: transform .5s; }
     .work:hover .shot img { transform: scale(1.04); }
@@ -476,7 +475,7 @@
     .plan.dark .ticks li::before { color: var(--lime); }
     /* el plan destacado va primero en el celular */
     .plan.pop { order: -1; background: var(--lime); border-width: 4px; box-shadow: 8px 8px 0 var(--black); margin-top: 10px; }
-    .anchor { background: var(--black); color: var(--cream); border: var(--b); border-radius: 18px; padding: 16px 18px; margin-bottom: 30px; max-width: 760px; transform: rotate(-.6deg); }
+    .anchor { background: var(--black); color: var(--cream); border: var(--b); border-radius: 18px; padding: 16px 18px; margin-bottom: 30px; max-width: 760px; }
     .anchor .mono { color: var(--lime); }
     .anchor p { margin-top: 4px; font-size: 17px; }
     .anchor s { opacity: .7; }
@@ -664,14 +663,14 @@
       </div>
       <div class="stats">
         <div class="stat"><b>5</b><span>proyectos online</span></div>
-        <div class="stat"><b>1 sem</b><span>tu web lista</span></div>
-        <div class="stat"><b>100%</b><span>a medida</span></div>
+        <div class="stat"><b>7 días</b><span>tu web lista</span></div>
+        <div class="stat"><b>$99.900</b><span>para arrancar</span></div>
       </div>
     </div>
     <div class="chat-wrap" id="demo-chat">
       <div class="sticker" aria-hidden="true">IA<br>24/7</div>
       <div class="chat" aria-hidden="true">
-        <div class="chat-top"><div class="av">🤖</div><div><b>Asistente IA</b><span class="on mono">en línea</span></div><span class="biz mono" id="chatBiz">Electro · cuotas</span></div>
+        <div class="chat-top"><div class="av">IA</div><div><b>Asistente IA</b><span class="on mono">en línea</span></div><span class="biz mono" id="chatBiz">Electro · cuotas</span></div>
         <div class="chat-body" id="chatBody"></div>
         <div class="chat-input">Escribí tu consulta… <span>➤</span></div>
       </div>
@@ -698,15 +697,14 @@
 <!-- SERVICIOS -->
 <section id="servicios">
   <div class="wrap">
-    <span class="mono">// Servicios</span>
-    <h2 class="h2 rv">Todo lo que tu<br>negocio <em>necesita</em></h2>
+    <h2 class="h2 rv">Diseño, publicación y soporte</h2>
     <p class="sub rv">Desde el diseño hasta el soporte continuo. Me encargo de todo para que vos te enfoques en tu negocio.</p>
     <div class="grid3 svc">
-      <div class="card rv"><div class="ico">🌐</div><h3>Páginas web a medida</h3><p>Diseño y desarrollo tu sitio desde cero: moderno, rápido y pensado para convertir visitas en clientes.</p>
+      <div class="card rv"><h3>Páginas web a medida</h3><p>Diseño y desarrollo tu sitio desde cero: moderno, rápido y pensado para convertir visitas en clientes.</p>
         <ul class="ticks"><li>Diseño único y personalizado</li><li>Preparada para aparecer en Google</li><li>Perfecto en celular y tablet</li><li>Tu dirección .com, sin trámites</li></ul></div>
-      <div class="card c-lime rv"><span class="badge mono">Próximamente</span><div class="ico">🤖</div><h3>Asistente con IA</h3><p>Atiende a tus clientes las 24 horas en tu web y en WhatsApp, con la información de tu negocio.</p>
+      <div class="card c-lime rv"><span class="badge mono">Próximamente</span><h3>Asistente con IA</h3><p>Atiende a tus clientes las 24 horas en tu web y en WhatsApp, con la información de tu negocio.</p>
         <ul class="ticks"><li>Responde consultas al instante</li><li>Pasa precios y disponibilidad</li><li>Toma pedidos y turnos</li><li>Te deriva cuando hace falta una persona</li></ul></div>
-      <div class="card rv"><div class="ico">🔧</div><h3>Mantenimiento y soporte</h3><p>Tu web siempre activa, segura y actualizada, con soporte cuando lo necesitás.</p>
+      <div class="card rv"><h3>Mantenimiento y soporte</h3><p>Tu web siempre activa, segura y actualizada, con soporte cuando lo necesitás.</p>
         <ul class="ticks"><li>Actualizaciones de contenido</li><li>Copias de respaldo de tu web</li><li>Protegida, con el candadito de sitio seguro</li><li>Reporte mensual de visitas</li></ul></div>
     </div>
   </div>
@@ -715,9 +713,8 @@
 <!-- TRABAJOS -->
 <section id="trabajos" style="padding-top:8px">
   <div class="wrap">
-    <span class="mono">// Portfolio</span>
-    <h2 class="h2 rv">Trabajos <em>reales</em></h2>
-    <p class="sub rv">Cinco webs online, funcionando hoy para negocios de verdad.</p>
+    <h2 class="h2 rv">Cinco negocios que ya tienen su web</h2>
+    <p class="sub rv">Todas online y funcionando hoy. Tocá cualquiera para verla en vivo.</p>
     <div class="works">
       <a class="card work rv" href="https://redmaspuntos.com/" target="_blank" rel="noopener noreferrer"><div class="shot"><img width="1400" height="875" src="assets/screenshots/red-mas-puntos.webp" alt="Red Más Puntos, red de puntos por suscripción para comercios del barrio" loading="lazy"></div>
         <div class="w-body"><div class="w-top"><div><b>Red Más Puntos</b><div class="mono domain">redmaspuntos.com</div></div><span class="go" aria-hidden="true">↗</span></div>
@@ -741,8 +738,7 @@
 <!-- EN EL CELULAR -->
 <section id="en-el-celular" style="padding-top:8px">
   <div class="wrap">
-    <span class="mono">// 📱 Vista real</span>
-    <h2 class="h2 rv">Así los ven <em>tus clientes</em></h2>
+    <h2 class="h2 rv">Así los ven tus clientes</h2>
     <p class="sub rv">El 70% de las visitas llega desde el teléfono. Estos son mis sitios reales, tal como se ven en un celular.</p>
     <div class="phones" tabindex="0" aria-label="Sitios vistos en celular, deslizá para ver más">
       <div class="phone"><div class="phone-frame"><img width="780" height="1688" src="assets/screenshots/mobile/red-mas-puntos.webp" alt="Red Más Puntos en celular" loading="lazy"></div><b>Red Más Puntos</b><a href="https://redmaspuntos.com/" target="_blank" rel="noopener noreferrer">Ver en vivo →</a></div>
@@ -758,19 +754,18 @@
 <!-- TESTIMONIOS -->
 <section id="testimonios" style="padding-top:8px">
   <div class="wrap">
-    <span class="mono">// Lo que dicen</span>
-    <h2 class="h2 rv">Clientes <em>contentos</em></h2>
-    <p class="sub rv">Lo que opinan los dueños de los negocios con los que trabajamos.</p>
+    <h2 class="h2 rv">Lo que dicen los dueños</h2>
+    <p class="sub rv">Woods Puppys y Electro Red, con sus palabras.</p>
     <div class="testis">
       <figure class="card testi c-lime rv">
         <div class="q" aria-hidden="true">“</div>
         <blockquote>Joel, de Lógica, entendió enseguida lo que queríamos transmitir. La web quedó hermosa, las familias nos encuentran y consultan directo, y la lista de espera nos ordenó todo. <mark>100% recomendable.</mark></blockquote>
-        <figcaption class="who"><img src="assets/clientes/woods-puppys.webp" alt="" width="56" height="56" loading="lazy"><div><b>Woods Puppys</b><div class="stars" aria-label="5 estrellas">★★★★★</div><a href="https://woodspuppys.com.ar/" target="_blank" rel="noopener noreferrer">woodspuppys.com.ar</a></div></figcaption>
+        <figcaption class="who"><img src="assets/clientes/woods-puppys.webp" alt="" width="56" height="56" loading="lazy"><div><b>Woods Puppys</b><a href="https://woodspuppys.com.ar/" target="_blank" rel="noopener noreferrer">woodspuppys.com.ar</a></div></figcaption>
       </figure>
       <figure class="card testi c-blue rv">
         <div class="q" aria-hidden="true">“</div>
         <blockquote>Ahora los promotores mandan el link del catálogo y el cliente ya elige solo, con la cuota a la vista. <mark>Nos ahorra tiempo en cada venta.</mark> Gracias, Joel y Lógica.</blockquote>
-        <figcaption class="who"><img src="assets/clientes/electro-red.webp" alt="" width="56" height="56" loading="lazy"><div><b>Electro Red</b><div class="stars" aria-label="5 estrellas">★★★★★</div><a href="https://electroredcuotas.com.ar/" target="_blank" rel="noopener noreferrer">electroredcuotas.com.ar</a></div></figcaption>
+        <figcaption class="who"><img src="assets/clientes/electro-red.webp" alt="" width="56" height="56" loading="lazy"><div><b>Electro Red</b><a href="https://electroredcuotas.com.ar/" target="_blank" rel="noopener noreferrer">electroredcuotas.com.ar</a></div></figcaption>
       </figure>
     </div>
   </div>
@@ -786,8 +781,7 @@
 <!-- PROCESO -->
 <section id="proceso">
   <div class="wrap">
-    <span class="mono">// Proceso</span>
-    <h2 class="h2 rv">Tres pasos. <em>Una semana.</em></h2>
+    <h2 class="h2 rv">Tres pasos. Una semana.</h2>
     <p class="sub rv">En tres pasos tu negocio ya tiene presencia online profesional.</p>
     <div class="grid3">
       <div class="card step rv"><div class="n">1</div><h3>Nos contactás</h3><p>Escribime por WhatsApp o Instagram. Charlamos sobre tu negocio y te doy un presupuesto sin compromiso.</p></div>
@@ -800,14 +794,13 @@
 <!-- POR QUÉ -->
 <section id="nosotros" style="padding-top:8px">
   <div class="wrap">
-    <span class="mono">// Por qué elegirme</span>
-    <h2 class="h2 rv">Código propio, <em>no plantillas</em></h2>
+    <h2 class="h2 rv">Código propio, no plantillas</h2>
     <p class="sub rv">Cada web se construye desde cero. El resultado se nota: más rápida, más única y mejor posicionada.</p>
     <div class="feats">
-      <div class="card feat rv"><div class="emo">🎨</div><h3>Diseñada para tu marca</h3><p>Tu estilo, tu contenido, tu marca. No hay dos iguales.</p></div>
-      <div class="card feat c-lime rv"><div class="emo">✏️</div><h3>Pensada para vos</h3><p>Sin copiar plantillas de Wix ni WordPress. Más única y más rápida.</p></div>
-      <div class="card feat rv"><div class="emo">🔍</div><h3>Aparece en Google</h3><p>Optimizada para buscadores desde el día uno, sin pagar publicidad.</p></div>
-      <div class="card feat c-pink rv"><div class="emo">📱</div><h3>Perfecta en el celular</h3><p>El 70% de tus clientes entra desde el teléfono. Se ve bien en cualquier pantalla.</p></div>
+      <div class="card feat rv"><h3>Diseñada para tu marca</h3><p>Tu estilo, tu contenido, tu marca. No hay dos iguales.</p></div>
+      <div class="card feat c-lime rv"><h3>Pensada para vos</h3><p>Sin copiar plantillas de Wix ni WordPress. Más única y más rápida.</p></div>
+      <div class="card feat rv"><h3>Aparece en Google</h3><p>Optimizada para buscadores desde el día uno, sin pagar publicidad.</p></div>
+      <div class="card feat c-pink rv"><h3>Perfecta en el celular</h3><p>El 70% de tus clientes entra desde el teléfono. Se ve bien en cualquier pantalla.</p></div>
     </div>
     <div class="compare">
       <div class="card bad rv"><h4>✗ Plantilla genérica</h4><ul><li>Mismo diseño que miles de sitios</li><li>Difícil de encontrar en Google</li><li>Te mandan un ZIP y desaparecen</li><li>Sin probar en celular</li><li>Costos extra que aparecen después</li></ul></div>
@@ -819,8 +812,7 @@
 <!-- PRECIOS -->
 <section id="precios" style="padding-top:8px">
   <div class="wrap">
-    <span class="mono">// Precios</span>
-    <h2 class="h2 rv">Precios <em>claros</em></h2>
+    <h2 class="h2 rv">Desde $99.900 de entrada</h2>
     <p class="sub rv">Una entrada chica para arrancar y una cuota mensual con todo incluido: tu web online, cuidada y con soporte. Muy pronto, también tu asistente con IA.</p>
     <div class="anchor rv">
       <span class="mono">Para que compares</span>
@@ -828,7 +820,7 @@
     </div>
     <div class="plans">
       <div class="card plan rv">
-        <div class="ico">🚀</div><span class="mono">Para arrancar</span><h3>Presencia</h3>
+        <span class="mono">Para arrancar</span><h3>Presencia</h3>
         <p>Una página potente para que tu negocio exista en Google y te escriban por WhatsApp.</p>
         <div class="price">$99.900 <small>de entrada</small></div>
         <div class="monthly">+ $19.900<small>/mes · unos $660 por día</small></div>
@@ -841,8 +833,8 @@
         <a href="https://wa.me/5491127165767?text=Hola%21%20Vi%20tu%20web%20y%20me%20interesa%20el%20plan%20Presencia." target="_blank" rel="noopener noreferrer" class="btn btn-w"><svg class="ico-wa" aria-hidden="true"><use href="#wa"/></svg>Quiero el plan Presencia</a>
       </div>
       <div class="card plan pop rv">
-        <span class="badge mono">⭐ El más elegido</span>
-        <div class="ico">🌐</div><span class="mono">Sitio web completo</span><h3>Negocio</h3>
+        <span class="badge mono">El más elegido</span>
+        <span class="mono">Sitio web completo</span><h3>Negocio</h3>
         <p>Tu web completa, con todo lo que tu negocio necesita para que te encuentren y te escriban.</p>
         <div class="price">$179.900 <small>de entrada</small></div>
         <div class="monthly">+ $34.900<small>/mes · unos $1.160 por día</small></div>
@@ -854,7 +846,7 @@
         <a href="https://wa.me/5491127165767?text=Hola%21%20Vi%20tu%20web%20y%20me%20interesa%20el%20plan%20Negocio%20con%20IA." target="_blank" rel="noopener noreferrer" class="btn"><svg class="ico-wa" aria-hidden="true"><use href="#wa"/></svg>Quiero el plan Negocio</a>
       </div>
       <div class="card plan dark rv">
-        <div class="ico">🛒</div><span class="mono">Tienda online</span><h3>Tienda</h3>
+        <span class="mono">Tienda online</span><h3>Tienda</h3>
         <p>Catálogo, carrito y cobro funcionando solos. Tu tienda vende aunque vos no estés. <a href="/tienda-online/" style="font-weight:800;text-decoration:underline">Ver cómo es →</a></p>
         <div class="price">$349.900 <small>de entrada</small></div>
         <div class="monthly">+ $59.900<small>/mes · menos de $2.000 por día</small></div>
@@ -866,8 +858,8 @@
         <a href="https://wa.me/5491127165767?text=Hola%21%20Vi%20tu%20web%20y%20me%20interesa%20el%20plan%20Tienda%20Online." target="_blank" rel="noopener noreferrer" class="btn"><svg class="ico-wa" aria-hidden="true"><use href="#wa"/></svg>Quiero mi Tienda</a>
       </div>
     </div>
-    <p class="addon ig rv">📸 <strong>Plus Instagram, para cualquier plan:</strong> te armamos o renovamos tu Instagram con foto de perfil, bio, <strong>6 publicaciones y 3 reels</strong>, destacados y una guía fácil para manejarlo. <strong>$69.900</strong> si lo sumás al contratar tu web ($89.900 aparte). <a href="https://wa.me/5491127165767?text=Hola%21%20Me%20interesa%20el%20Plus%20Instagram." target="_blank" rel="noopener noreferrer">Lo quiero →</a></p>
-    <p class="addon rv">🤖 <strong>Próximamente: asistente con IA para tu web y tu WhatsApp.</strong> Viene incluido en los planes <strong>Negocio</strong> y <strong>Tienda</strong>. Si te interesa, anotate y te aviso primero. <a href="https://wa.me/5491127165767?text=Hola%21%20Me%20interesa%20el%20asistente%20con%20IA.%20Avisame%20cuando%20est%C3%A9%20listo." target="_blank" rel="noopener noreferrer">Avisame →</a></p>
+    <p class="addon ig rv"><strong>Plus Instagram, para cualquier plan:</strong> te armamos o renovamos tu Instagram con foto de perfil, bio, <strong>6 publicaciones y 3 reels</strong>, destacados y una guía fácil para manejarlo. <strong>$69.900</strong> si lo sumás al contratar tu web ($89.900 aparte). <a href="https://wa.me/5491127165767?text=Hola%21%20Me%20interesa%20el%20Plus%20Instagram." target="_blank" rel="noopener noreferrer">Lo quiero →</a></p>
+    <p class="addon rv"><strong>Próximamente: asistente con IA para tu web y tu WhatsApp.</strong> Viene incluido en los planes <strong>Negocio</strong> y <strong>Tienda</strong>. Si te interesa, anotate y te aviso primero. <a href="https://wa.me/5491127165767?text=Hola%21%20Me%20interesa%20el%20asistente%20con%20IA.%20Avisame%20cuando%20est%C3%A9%20listo." target="_blank" rel="noopener noreferrer">Avisame →</a></p>
     <div class="incluye">
       <div class="card cuota rv">
         <span class="mono">Todos los meses</span>
@@ -897,7 +889,7 @@
     <p class="note rv"><strong>Cómo funciona el pago:</strong> la entrada la podés pagar en <strong>2 partes</strong>: la mitad al arrancar y la otra mitad cuando aprobás el diseño, antes de publicar. Después, una cuota mensual (mínimo 6 meses), que se actualiza por inflación cada 6 meses. El dominio (tu dirección web, como tunegocio.com) lo compro y configuro yo, sin que hagas ningún trámite, y queda registrado a <strong>tu nombre</strong>; desde el segundo año la renovación se cobra a precio de costo. Si dejás de pagar la cuota, el sitio se da de baja, pero el dominio sigue siendo tuyo. Para cumplir los plazos, necesito el contenido al arrancar: si pasan más de 30 días sin recibirlo, el proyecto se pausa.</p>
     <p class="note rv"><strong>No incluido en los planes</strong> (te lo cotizo si lo necesitás): diseño de logo, fotos profesionales, otros idiomas, y cambiar el diseño completo después de aprobado.</p>
     <div class="card c-lime guarantee rv">
-      <h3>Sin riesgo para vos 🛡️</h3>
+      <h3>Sin riesgo para vos</h3>
       <ul>
         <li><strong>Primero lo ves, después pagás la cuota.</strong> Te muestro el sitio terminado y recién cuando estás conforme arranca el pago mensual.</li>
         <li><strong>Sin permanencia después de los 6 meses.</strong> Si no estás conforme, te vas cuando quieras, sin multas ni letra chica.</li>
@@ -910,39 +902,38 @@
 <!-- DEMOS -->
 <section id="demos" style="padding-top:8px">
   <div class="wrap">
-    <span class="mono">// Demos</span>
-    <h2 class="h2 rv">Así puede quedar <em>la tuya</em></h2>
+    <h2 class="h2 rv">Así puede quedar la tuya</h2>
     <p class="sub rv">Demos de distintos rubros para que imagines cómo podría verse tu sitio.</p>
     <p class="disclaimer rv"><strong>Tu web no va a ser ninguna de estas.</strong> Son solo para inspirarte: cada proyecto es 100% único, pensado y construido desde cero para tu negocio.</p>
   </div>
   <div class="demos">
     <div class="demos-track">
-      <a class="demo" href="/demos/ecommerce/index.html" target="_blank" rel="noopener noreferrer"><img src="assets/demos/ecommerce.webp" alt="Ejemplo de tienda online" loading="lazy"><span>🛒 Tienda online</span></a>
-      <a class="demo" href="/demos/gimnasio/index.html" target="_blank" rel="noopener noreferrer"><img src="assets/demos/gimnasio.webp" alt="Ejemplo de página web para un gimnasio" loading="lazy"><span>💪 Gimnasio</span></a>
-      <a class="demo" href="/demos/landing/index.html" target="_blank" rel="noopener noreferrer"><img src="assets/demos/landing.webp" alt="Ejemplo de página web para un coach" loading="lazy"><span>🎯 Coach</span></a>
-      <a class="demo" href="/demos/restaurante/index.html" target="_blank" rel="noopener noreferrer"><img src="assets/demos/restaurante.webp" alt="Ejemplo de página web para un restaurante" loading="lazy"><span>🍽️ Restaurante</span></a>
-      <a class="demo" href="/demos/inmobiliaria/index.html" target="_blank" rel="noopener noreferrer"><img src="assets/demos/inmobiliaria.webp" alt="Ejemplo de página web para una inmobiliaria" loading="lazy"><span>🏠 Inmobiliaria</span></a>
-      <a class="demo" href="/demos/barberia/index.html" target="_blank" rel="noopener noreferrer"><img src="assets/demos/barberia.webp" alt="Ejemplo de página web para una barbería" loading="lazy"><span>💈 Barbería</span></a>
-      <a class="demo" href="/demos/ecommerce/index.html" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1"><img src="assets/demos/ecommerce.webp" alt="" loading="lazy"><span>🛒 Tienda online</span></a>
-      <a class="demo" href="/demos/gimnasio/index.html" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1"><img src="assets/demos/gimnasio.webp" alt="" loading="lazy"><span>💪 Gimnasio</span></a>
-      <a class="demo" href="/demos/landing/index.html" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1"><img src="assets/demos/landing.webp" alt="" loading="lazy"><span>🎯 Coach</span></a>
-      <a class="demo" href="/demos/restaurante/index.html" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1"><img src="assets/demos/restaurante.webp" alt="" loading="lazy"><span>🍽️ Restaurante</span></a>
-      <a class="demo" href="/demos/inmobiliaria/index.html" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1"><img src="assets/demos/inmobiliaria.webp" alt="" loading="lazy"><span>🏠 Inmobiliaria</span></a>
-      <a class="demo" href="/demos/barberia/index.html" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1"><img src="assets/demos/barberia.webp" alt="" loading="lazy"><span>💈 Barbería</span></a>
+      <a class="demo" href="/demos/ecommerce/index.html" target="_blank" rel="noopener noreferrer"><img src="assets/demos/ecommerce.webp" alt="Ejemplo de tienda online" loading="lazy"><span>Tienda online</span></a>
+      <a class="demo" href="/demos/gimnasio/index.html" target="_blank" rel="noopener noreferrer"><img src="assets/demos/gimnasio.webp" alt="Ejemplo de página web para un gimnasio" loading="lazy"><span>Gimnasio</span></a>
+      <a class="demo" href="/demos/landing/index.html" target="_blank" rel="noopener noreferrer"><img src="assets/demos/landing.webp" alt="Ejemplo de página web para un coach" loading="lazy"><span>Coach</span></a>
+      <a class="demo" href="/demos/restaurante/index.html" target="_blank" rel="noopener noreferrer"><img src="assets/demos/restaurante.webp" alt="Ejemplo de página web para un restaurante" loading="lazy"><span>Restaurante</span></a>
+      <a class="demo" href="/demos/inmobiliaria/index.html" target="_blank" rel="noopener noreferrer"><img src="assets/demos/inmobiliaria.webp" alt="Ejemplo de página web para una inmobiliaria" loading="lazy"><span>Inmobiliaria</span></a>
+      <a class="demo" href="/demos/barberia/index.html" target="_blank" rel="noopener noreferrer"><img src="assets/demos/barberia.webp" alt="Ejemplo de página web para una barbería" loading="lazy"><span>Barbería</span></a>
+      <a class="demo" href="/demos/ecommerce/index.html" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1"><img src="assets/demos/ecommerce.webp" alt="" loading="lazy"><span>Tienda online</span></a>
+      <a class="demo" href="/demos/gimnasio/index.html" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1"><img src="assets/demos/gimnasio.webp" alt="" loading="lazy"><span>Gimnasio</span></a>
+      <a class="demo" href="/demos/landing/index.html" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1"><img src="assets/demos/landing.webp" alt="" loading="lazy"><span>Coach</span></a>
+      <a class="demo" href="/demos/restaurante/index.html" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1"><img src="assets/demos/restaurante.webp" alt="" loading="lazy"><span>Restaurante</span></a>
+      <a class="demo" href="/demos/inmobiliaria/index.html" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1"><img src="assets/demos/inmobiliaria.webp" alt="" loading="lazy"><span>Inmobiliaria</span></a>
+      <a class="demo" href="/demos/barberia/index.html" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1"><img src="assets/demos/barberia.webp" alt="" loading="lazy"><span>Barbería</span></a>
     </div>
     <div class="demos-track rev">
-      <a class="demo" href="/demos/spa/index.html" target="_blank" rel="noopener noreferrer"><img src="assets/demos/spa.webp" alt="Ejemplo de página web para un spa" loading="lazy"><span>🌿 Spa y estética</span></a>
-      <a class="demo" href="/demos/agencia/index.html" target="_blank" rel="noopener noreferrer"><img src="assets/demos/agencia.webp" alt="Ejemplo de página web para una agencia" loading="lazy"><span>⚡ Agencia digital</span></a>
-      <a class="demo" href="/demos/consultorio/index.html" target="_blank" rel="noopener noreferrer"><img src="assets/demos/consultorio.webp" alt="Ejemplo de página web para un consultorio" loading="lazy"><span>🦷 Consultorio</span></a>
-      <a class="demo" href="/demos/hotel/index.html" target="_blank" rel="noopener noreferrer"><img src="assets/demos/hotel.webp" alt="Ejemplo de página web para un hotel" loading="lazy"><span>🏡 Hotel y cabañas</span></a>
-      <a class="demo" href="/demos/elearning/index.html" target="_blank" rel="noopener noreferrer"><img src="assets/demos/elearning.webp" alt="Ejemplo de página web para una academia online" loading="lazy"><span>🎓 Academia</span></a>
-      <a class="demo" href="/demos/juridico/index.html" target="_blank" rel="noopener noreferrer"><img src="assets/demos/juridico.webp" alt="Ejemplo de página web para un estudio jurídico" loading="lazy"><span>⚖️ Estudio jurídico</span></a>
-      <a class="demo" href="/demos/spa/index.html" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1"><img src="assets/demos/spa.webp" alt="" loading="lazy"><span>🌿 Spa y estética</span></a>
-      <a class="demo" href="/demos/agencia/index.html" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1"><img src="assets/demos/agencia.webp" alt="" loading="lazy"><span>⚡ Agencia digital</span></a>
-      <a class="demo" href="/demos/consultorio/index.html" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1"><img src="assets/demos/consultorio.webp" alt="" loading="lazy"><span>🦷 Consultorio</span></a>
-      <a class="demo" href="/demos/hotel/index.html" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1"><img src="assets/demos/hotel.webp" alt="" loading="lazy"><span>🏡 Hotel y cabañas</span></a>
-      <a class="demo" href="/demos/elearning/index.html" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1"><img src="assets/demos/elearning.webp" alt="" loading="lazy"><span>🎓 Academia</span></a>
-      <a class="demo" href="/demos/juridico/index.html" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1"><img src="assets/demos/juridico.webp" alt="" loading="lazy"><span>⚖️ Estudio jurídico</span></a>
+      <a class="demo" href="/demos/spa/index.html" target="_blank" rel="noopener noreferrer"><img src="assets/demos/spa.webp" alt="Ejemplo de página web para un spa" loading="lazy"><span>Spa y estética</span></a>
+      <a class="demo" href="/demos/agencia/index.html" target="_blank" rel="noopener noreferrer"><img src="assets/demos/agencia.webp" alt="Ejemplo de página web para una agencia" loading="lazy"><span>Agencia digital</span></a>
+      <a class="demo" href="/demos/consultorio/index.html" target="_blank" rel="noopener noreferrer"><img src="assets/demos/consultorio.webp" alt="Ejemplo de página web para un consultorio" loading="lazy"><span>Consultorio</span></a>
+      <a class="demo" href="/demos/hotel/index.html" target="_blank" rel="noopener noreferrer"><img src="assets/demos/hotel.webp" alt="Ejemplo de página web para un hotel" loading="lazy"><span>Hotel y cabañas</span></a>
+      <a class="demo" href="/demos/elearning/index.html" target="_blank" rel="noopener noreferrer"><img src="assets/demos/elearning.webp" alt="Ejemplo de página web para una academia online" loading="lazy"><span>Academia</span></a>
+      <a class="demo" href="/demos/juridico/index.html" target="_blank" rel="noopener noreferrer"><img src="assets/demos/juridico.webp" alt="Ejemplo de página web para un estudio jurídico" loading="lazy"><span>Estudio jurídico</span></a>
+      <a class="demo" href="/demos/spa/index.html" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1"><img src="assets/demos/spa.webp" alt="" loading="lazy"><span>Spa y estética</span></a>
+      <a class="demo" href="/demos/agencia/index.html" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1"><img src="assets/demos/agencia.webp" alt="" loading="lazy"><span>Agencia digital</span></a>
+      <a class="demo" href="/demos/consultorio/index.html" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1"><img src="assets/demos/consultorio.webp" alt="" loading="lazy"><span>Consultorio</span></a>
+      <a class="demo" href="/demos/hotel/index.html" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1"><img src="assets/demos/hotel.webp" alt="" loading="lazy"><span>Hotel y cabañas</span></a>
+      <a class="demo" href="/demos/elearning/index.html" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1"><img src="assets/demos/elearning.webp" alt="" loading="lazy"><span>Academia</span></a>
+      <a class="demo" href="/demos/juridico/index.html" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1"><img src="assets/demos/juridico.webp" alt="" loading="lazy"><span>Estudio jurídico</span></a>
     </div>
   </div>
   <div class="wrap" style="margin-top:22px"><a href="/demos/" target="_blank" rel="noopener noreferrer" class="btn btn-w">Ver todas las demos →</a></div>
@@ -951,21 +942,20 @@
 <!-- FAQ -->
 <section id="faq" style="padding-top:8px">
   <div class="wrap">
-    <span class="mono">// Dudas frecuentes</span>
-    <h2 class="h2 rv">Te respondo <em>todo</em></h2>
-    <p class="sub rv">Las preguntas que más me hacen antes de arrancar.</p>
+    <h2 class="h2 rv">Lo que me preguntan antes de arrancar</h2>
+    <p class="sub rv">Si tu duda no está acá, escribime por WhatsApp.</p>
     <div class="faq">
-      <details class="rv"><summary>⏱️ ¿Cuánto tarda en estar lista mi web?</summary><p>El plan Presencia o un sitio web los tenés en <strong>5 a 7 días</strong>, y una tienda online en <strong>10 a 14 días</strong>. El único requisito es que me des el contenido desde el inicio; de ahí me encargo yo de todo.</p></details>
-      <details class="rv"><summary>💳 ¿Tengo que pagar todo antes de empezar?</summary><p>No. Pagás una <strong>entrada</strong>, que podés dividir en 2 partes (la mitad al arrancar y la otra cuando aprobás el diseño), y después una <strong>cuota mensual</strong> (mínimo 6 meses) que incluye que tu web esté online, cuidada y con soporte. Podés pagar por transferencia o MercadoPago.</p></details>
-      <details class="rv"><summary>🌐 ¿Tengo que comprar el dominio yo?</summary><p>No, de eso me encargo yo: lo compro, lo configuro y queda registrado a <strong>tu nombre</strong>. Vos no hacés ningún trámite. La entrada ya cubre tu dominio <strong>.com</strong> del primer año. Desde el segundo año, la renovación (unos $15.000 a $18.000 por año) se cobra aparte, a precio de costo.</p></details>
-      <details class="rv"><summary>📋 ¿Qué necesito tener listo para arrancar?</summary><p>Solo tres cosas: <strong>a qué te dedicás</strong>, tus datos de contacto y algún ejemplo de estilo que te guste. <strong>Los textos los redactamos nosotros</strong> con lo que nos contás. Si tenés fotos, mejor; si no, usamos imágenes de calidad gratuitas. No necesitás saber nada de tecnología.</p></details>
-      <details class="rv"><summary>🧩 ¿Y si quiero algo que no está en mi plan?</summary><p>Lo cotizamos con <strong>precio fijo</strong> según el tamaño: un cambio extra <strong>$9.000</strong>, una sección nueva <strong>$45.000</strong>, una página o función nueva <strong>desde $90.000</strong>. Siempre te paso el precio antes y no hago nada sin tu ok. Logo, fotos profesionales u otros idiomas también se cotizan aparte.</p></details>
-      <details class="rv"><summary>✏️ ¿Puedo pedir cambios después de publicada?</summary><p>Sí, siempre. Tu cuota incluye <strong>hasta 5 cambios chicos por mes</strong> (textos, fotos, horarios, precios, promos), que aplico en 48 a 72 horas; en la Tienda, además, hasta 10 productos por mes, y los precios los cambiás vos al instante desde tu panel. Algo nuevo, como una sección o una función, se cotiza aparte con precio fijo.</p></details>
-      <details class="rv"><summary>📱 ¿Se va a ver bien en el celular?</summary><p>Sí, 100%. Diseño primero para celular y pruebo cada web en varios dispositivos antes de publicarla.</p></details>
-      <details class="rv"><summary>📍 ¿Trabajás solo en Buenos Aires?</summary><p>Con todo el país. Trabajo <strong>100% remoto</strong>: todo el proceso se hace por WhatsApp y online.</p></details>
-      <details class="rv"><summary>🤖 ¿Qué es el asistente con IA y en qué planes viene?</summary><p>Es un asistente con inteligencia artificial que responde a tus clientes las 24 horas, en tu web y en tu WhatsApp, con la información real de tu negocio: productos, precios, horarios y cómo comprar. Viene <strong>incluido en los planes Negocio y Tienda</strong> y está en lanzamiento: si te interesa, escribinos y te avisamos primero.</p></details>
-      <details class="rv"><summary>📸 ¿También me pueden armar el Instagram?</summary><p>Sí, con el <strong>Plus Instagram</strong>, que se suma a cualquier plan: armamos o renovamos tu perfil con foto, bio con link a tu web, botón de WhatsApp, 6 publicaciones, 3 reels, destacados y una guía fácil para que lo manejes vos. Cuesta <strong>$69.900</strong> si lo sumás al contratar tu web, o $89.900 aparte.</p></details>
-      <details class="rv"><summary>💰 ¿Cuánto cuesta una página web para mi negocio?</summary><p>Con nosotros, una página web a medida arranca en <strong>$99.900 de entrada + $19.900 por mes</strong> (plan Presencia). Un sitio de hasta 5 páginas cuesta $179.900 + $34.900/mes (plan Negocio) y una tienda online con MercadoPago, $349.900 + $59.900/mes (plan Tienda). La cuota incluye el hosting, la seguridad, hasta 5 cambios por mes y soporte, y el dominio va incluido el primer año. ¿Querés comparar con otras opciones? Leé nuestra <a href="/cuanto-cuesta-una-pagina-web/" style="font-weight:800;text-decoration:underline">guía de precios de páginas web</a>.</p></details>
+      <details class="rv"><summary>¿Cuánto tarda en estar lista mi web?</summary><p>El plan Presencia o un sitio web los tenés en <strong>5 a 7 días</strong>, y una tienda online en <strong>10 a 14 días</strong>. El único requisito es que me des el contenido desde el inicio; de ahí me encargo yo de todo.</p></details>
+      <details class="rv"><summary>¿Tengo que pagar todo antes de empezar?</summary><p>No. Pagás una <strong>entrada</strong>, que podés dividir en 2 partes (la mitad al arrancar y la otra cuando aprobás el diseño), y después una <strong>cuota mensual</strong> (mínimo 6 meses) que incluye que tu web esté online, cuidada y con soporte. Podés pagar por transferencia o MercadoPago.</p></details>
+      <details class="rv"><summary>¿Tengo que comprar el dominio yo?</summary><p>No, de eso me encargo yo: lo compro, lo configuro y queda registrado a <strong>tu nombre</strong>. Vos no hacés ningún trámite. La entrada ya cubre tu dominio <strong>.com</strong> del primer año. Desde el segundo año, la renovación (unos $15.000 a $18.000 por año) se cobra aparte, a precio de costo.</p></details>
+      <details class="rv"><summary>¿Qué necesito tener listo para arrancar?</summary><p>Solo tres cosas: <strong>a qué te dedicás</strong>, tus datos de contacto y algún ejemplo de estilo que te guste. <strong>Los textos los redactamos nosotros</strong> con lo que nos contás. Si tenés fotos, mejor; si no, usamos imágenes de calidad gratuitas. No necesitás saber nada de tecnología.</p></details>
+      <details class="rv"><summary>¿Y si quiero algo que no está en mi plan?</summary><p>Lo cotizamos con <strong>precio fijo</strong> según el tamaño: un cambio extra <strong>$9.000</strong>, una sección nueva <strong>$45.000</strong>, una página o función nueva <strong>desde $90.000</strong>. Siempre te paso el precio antes y no hago nada sin tu ok. Logo, fotos profesionales u otros idiomas también se cotizan aparte.</p></details>
+      <details class="rv"><summary>¿Puedo pedir cambios después de publicada?</summary><p>Sí, siempre. Tu cuota incluye <strong>hasta 5 cambios chicos por mes</strong> (textos, fotos, horarios, precios, promos), que aplico en 48 a 72 horas; en la Tienda, además, hasta 10 productos por mes, y los precios los cambiás vos al instante desde tu panel. Algo nuevo, como una sección o una función, se cotiza aparte con precio fijo.</p></details>
+      <details class="rv"><summary>¿Se va a ver bien en el celular?</summary><p>Sí, 100%. Diseño primero para celular y pruebo cada web en varios dispositivos antes de publicarla.</p></details>
+      <details class="rv"><summary>¿Trabajás solo en Buenos Aires?</summary><p>Con todo el país. Trabajo <strong>100% remoto</strong>: todo el proceso se hace por WhatsApp y online.</p></details>
+      <details class="rv"><summary>¿Qué es el asistente con IA y en qué planes viene?</summary><p>Es un asistente con inteligencia artificial que responde a tus clientes las 24 horas, en tu web y en tu WhatsApp, con la información real de tu negocio: productos, precios, horarios y cómo comprar. Viene <strong>incluido en los planes Negocio y Tienda</strong> y está en lanzamiento: si te interesa, escribinos y te avisamos primero.</p></details>
+      <details class="rv"><summary>¿También me pueden armar el Instagram?</summary><p>Sí, con el <strong>Plus Instagram</strong>, que se suma a cualquier plan: armamos o renovamos tu perfil con foto, bio con link a tu web, botón de WhatsApp, 6 publicaciones, 3 reels, destacados y una guía fácil para que lo manejes vos. Cuesta <strong>$69.900</strong> si lo sumás al contratar tu web, o $89.900 aparte.</p></details>
+      <details class="rv"><summary>¿Cuánto cuesta una página web para mi negocio?</summary><p>Con nosotros, una página web a medida arranca en <strong>$99.900 de entrada + $19.900 por mes</strong> (plan Presencia). Un sitio de hasta 5 páginas cuesta $179.900 + $34.900/mes (plan Negocio) y una tienda online con MercadoPago, $349.900 + $59.900/mes (plan Tienda). La cuota incluye el hosting, la seguridad, hasta 5 cambios por mes y soporte, y el dominio va incluido el primer año. ¿Querés comparar con otras opciones? Leé nuestra <a href="/cuanto-cuesta-una-pagina-web/" style="font-weight:800;text-decoration:underline">guía de precios de páginas web</a>.</p></details>
     </div>
   </div>
 </section>
@@ -973,8 +963,7 @@
 <!-- QUIZ -->
 <section id="empezar" style="padding-top:8px">
   <div class="wrap">
-    <span class="mono">// Empecemos</span>
-    <h2 class="h2 rv">3 toques y <em>cotizamos</em></h2>
+    <h2 class="h2 rv">3 toques y cotizamos</h2>
     <p class="sub rv">Respondé 3 preguntas rápidas y te preparo una cotización a medida por WhatsApp. Sin compromiso.</p>
     <div class="quiz rv" id="quiz">
       <div class="quiz-progress"><span id="quizBar"></span></div>
@@ -987,7 +976,6 @@
 <!-- CONTACTO -->
 <section id="contacto" class="cta">
   <div class="wrap rv">
-    <span class="mono">// ¿Y ahora?</span>
     <h2 class="h2">¿Hacemos<br>la tuya?</h2>
     <p>Escribime por WhatsApp y en menos de 24 horas tenés tu presupuesto. Sin vueltas, sin compromiso.</p>
     <div class="ctas">
@@ -1114,18 +1102,18 @@
     const WA = '5491127165767';
     const QUESTIONS = [
       { q: '¿Qué necesitás para tu negocio?', key: 'Necesito', options: [
-        { emoji: '🌐', label: 'Un sitio web profesional', val: 'un sitio web profesional' },
-        { emoji: '🛒', label: 'Una tienda online para vender', val: 'una tienda online' },
-        { emoji: '🤖', label: 'Un asistente con IA', val: 'un asistente con IA' },
-        { emoji: '🤔', label: 'No estoy seguro, quiero asesorarme', val: 'asesoramiento (no sé cuál me conviene)' } ] },
+        { label: 'Un sitio web profesional', val: 'un sitio web profesional' },
+        { label: 'Una tienda online para vender', val: 'una tienda online' },
+        { label: 'Un asistente con IA', val: 'un asistente con IA' },
+        { label: 'No estoy seguro, quiero asesorarme', val: 'asesoramiento (no sé cuál me conviene)' } ] },
       { q: '¿Tenés Instagram u otra red con tu contenido?', key: 'Redes', options: [
-        { emoji: '✅', label: 'Sí, activo y con material', val: 'Instagram activo con material' },
-        { emoji: '🌱', label: 'Sí, pero medio abandonado', val: 'Instagram flojo/abandonado' },
-        { emoji: '🚫', label: 'No tengo redes todavía', val: 'sin redes todavía' } ] },
+        { label: 'Sí, activo y con material', val: 'Instagram activo con material' },
+        { label: 'Sí, pero medio abandonado', val: 'Instagram flojo/abandonado' },
+        { label: 'No tengo redes todavía', val: 'sin redes todavía' } ] },
       { q: '¿Tenés fotos y logo de tu marca?', key: 'Material', options: [
-        { emoji: '📸', label: 'Sí, tengo fotos y logo', val: 'tengo fotos y logo' },
-        { emoji: '🗂️', label: 'Algo tengo, no mucho', val: 'algo de material' },
-        { emoji: '🆕', label: 'No, empiezo de cero', val: 'sin material (de cero)' } ] },
+        { label: 'Sí, tengo fotos y logo', val: 'tengo fotos y logo' },
+        { label: 'Algo tengo, no mucho', val: 'algo de material' },
+        { label: 'No, empiezo de cero', val: 'sin material (de cero)' } ] },
     ];
     let idx = 0; const answers = [];
     function render(){
@@ -1134,7 +1122,7 @@
       step.innerHTML =
         `<div class="quiz-count mono">Pregunta ${idx + 1} de ${QUESTIONS.length}</div>
          <div class="quiz-q">${item.q}</div>
-         <div class="quiz-options">${item.options.map((o, i) => `<button class="quiz-opt" data-i="${i}"><span class="quiz-opt-emoji">${o.emoji}</span><span>${o.label}</span></button>`).join('')}</div>
+         <div class="quiz-options">${item.options.map((o, i) => `<button class="quiz-opt" data-i="${i}"><span>${o.label}</span></button>`).join('')}</div>
          ${idx > 0 ? '<button class="quiz-back" id="quizBack">← Volver</button>' : ''}`;
       step.querySelectorAll('.quiz-opt').forEach(btn => btn.addEventListener('click', () => {
         answers[idx] = item.options[+btn.dataset.i].val;
@@ -1149,11 +1137,10 @@
       const href = `https://wa.me/${WA}?text=Hola! Hice el test en tu web y quiero cotizar %F0%9F%91%87%0A%0A${lines}%0A%0A¿Cómo seguimos?`;
       step.innerHTML =
         `<div class="quiz-result">
-           <div class="quiz-result-icon">🎯</div>
-           <div class="quiz-result-title">¡Listo! Ya tengo tu perfil</div>
+                      <div class="quiz-result-title">Listo, ya tengo tu perfil</div>
            <p>Preparé tus respuestas en un mensaje. Tocá abajo y te respondo con una cotización a medida, sin compromiso.</p>
            <a href="${href}" target="_blank" rel="noopener noreferrer" class="btn btn-wa"><svg class="ico-wa" aria-hidden="true"><use href="#wa"/></svg>Enviar y cotizar por WhatsApp</a>
-           <button class="quiz-back" id="quizRestart">↺ Volver a empezar</button>
+           <button class="quiz-back" id="quizRestart">Volver a empezar</button>
          </div>`;
       document.getElementById('quizRestart').addEventListener('click', () => { idx = 0; answers.length = 0; render(); });
     }

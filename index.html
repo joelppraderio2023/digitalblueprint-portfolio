@@ -466,6 +466,13 @@
     .plan.dark { background: var(--black); color: var(--cream); }
     .plan.dark .ticks li::before { color: var(--lime); }
     /* el plan destacado va primero en el celular */
+    /* Listón navideño en la esquina de cada plan (se va solo el 1/1) */
+    .liston { position: absolute; top: 0; right: 0; width: 170px; height: 170px; overflow: hidden; border-top-right-radius: 19px; pointer-events: none; z-index: 1; }
+    .liston span { position: absolute; top: 36px; right: -56px; width: 250px; transform: rotate(45deg); text-align: center; padding: 8px 0 7px;
+      background: #D62839; color: #fff; font: 800 15px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase;
+      border-top: 3px solid var(--black); border-bottom: 3px solid var(--black);
+      box-shadow: inset 0 3px 0 #1E8A4C, inset 0 -3px 0 #1E8A4C; }
+    .plan.pop .badge { right: auto; left: 16px; }
     .plan.pop { order: -1; background: var(--lime); border-width: 4px; box-shadow: 8px 8px 0 var(--black); margin-top: 10px; }
     .anchor { background: var(--black); color: var(--cream); border: var(--b); border-radius: 18px; padding: 16px 18px; margin-bottom: 30px; max-width: 760px; }
     .anchor .mono { color: var(--lime); }
@@ -836,6 +843,7 @@
     </div>
     <div class="plans">
       <div class="card plan rv">
+        <div class="liston solo-promo" aria-hidden="true"><span>🎄 Navidad</span></div>
         <span class="mono">Para arrancar</span><h3>Presencia</h3>
         <p>Una página potente para que tu negocio exista en Google y te escriban por WhatsApp.</p>
         <div class="price"><s class="lista solo-promo" aria-label="Precio de lista: $119.900">$119.900</s><span class="off solo-promo">20% OFF</span><br class="solo-promo"><span class="solo-promo">$95.900</span><span class="post-promo">$119.900</span> <small>de entrada</small></div>
@@ -849,6 +857,7 @@
         <a href="https://wa.me/5491127165767?text=Hola%21%20Vi%20tu%20web%20y%20me%20interesa%20el%20plan%20Presencia." target="_blank" rel="noopener noreferrer" class="btn btn-w"><svg class="ico-wa" aria-hidden="true"><use href="#wa"/></svg>Quiero el plan Presencia</a>
       </div>
       <div class="card plan pop rv">
+        <div class="liston solo-promo" aria-hidden="true"><span>🎄 Navidad</span></div>
         <span class="badge mono">El más elegido</span>
         <span class="mono">Sitio web completo</span><h3>Negocio</h3>
         <p>Tu web completa, con todo lo que tu negocio necesita para que te encuentren y te escriban.</p>
@@ -862,6 +871,7 @@
         <a href="https://wa.me/5491127165767?text=Hola%21%20Vi%20tu%20web%20y%20me%20interesa%20el%20plan%20Negocio." target="_blank" rel="noopener noreferrer" class="btn"><svg class="ico-wa" aria-hidden="true"><use href="#wa"/></svg>Quiero el plan Negocio</a>
       </div>
       <div class="card plan dark rv">
+        <div class="liston solo-promo" aria-hidden="true"><span>🎄 Navidad</span></div>
         <span class="mono">Tienda online</span><h3>Tienda</h3>
         <p>Catálogo, carrito y cobro funcionando solos. Tu tienda vende aunque vos no estés. <a href="/tienda-online/" style="font-weight:800;text-decoration:underline">Ver cómo es →</a></p>
         <div class="price"><s class="lista solo-promo" aria-label="Precio de lista: $419.900">$419.900</s><span class="off solo-promo">20% OFF</span><br class="solo-promo"><span class="solo-promo">$335.900</span><span class="post-promo">$419.900</span> <small>de entrada</small></div>

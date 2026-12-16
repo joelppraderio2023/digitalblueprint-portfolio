@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Páginas web a medida y tiendas online en Argentina | LógIcA</title>
-  <meta name="description" content="Diseño de páginas web a medida y tiendas online para negocios de toda Argentina. Lista en 7 días, dominio incluido y precio fijo. Desde $99.900.">
+  <meta name="description" content="Diseño de páginas web a medida y tiendas online para negocios de toda Argentina. Lista en 7 días, dominio incluido y precio fijo. Desde $95.900 con 20% OFF hasta el 31/12.">
 
   <!-- ── SEO ── -->
   <meta name="author" content="LógIcA">
@@ -105,10 +105,10 @@
             {
               "@type": "Offer",
               "name": "Plan Presencia",
-              "price": "99900",
+              "price": "95900",
               "priceCurrency": "ARS",
               "priceValidUntil": "2026-12-31",
-              "description": "Entrada de $99.900 + cuota mensual de $19.900 (mínimo 6 meses).",
+              "description": "Entrada de $95.900 + cuota mensual de $19.100 (20% OFF hasta el 31/12; lista $119.900 + $23.900) (mínimo 6 meses).",
               "itemOffered": {
                 "@type": "Service",
                 "name": "Plan Presencia",
@@ -121,10 +121,10 @@
             {
               "@type": "Offer",
               "name": "Plan Negocio",
-              "price": "179900",
+              "price": "172700",
               "priceCurrency": "ARS",
               "priceValidUntil": "2026-12-31",
-              "description": "Entrada de $179.900 + cuota mensual de $34.900 (mínimo 6 meses).",
+              "description": "Entrada de $172.700 + cuota mensual de $33.500 (20% OFF hasta el 31/12; lista $215.900 + $41.900) (mínimo 6 meses).",
               "itemOffered": {
                 "@type": "Service",
                 "name": "Plan Negocio",
@@ -137,10 +137,10 @@
             {
               "@type": "Offer",
               "name": "Plan Tienda",
-              "price": "349900",
+              "price": "335900",
               "priceCurrency": "ARS",
               "priceValidUntil": "2026-12-31",
-              "description": "Entrada de $349.900 + cuota mensual de $59.900 (mínimo 6 meses).",
+              "description": "Entrada de $335.900 + cuota mensual de $57.500 (20% OFF hasta el 31/12; lista $419.900 + $71.900) (mínimo 6 meses).",
               "itemOffered": {
                 "@type": "Service",
                 "name": "Plan Tienda",
@@ -169,7 +169,7 @@
         "@id": "https://logicawebs.com.ar/#webpage",
         "url": "https://logicawebs.com.ar",
         "name": "Páginas web a medida y tiendas online en Argentina | LógIcA",
-        "description": "Diseño de páginas web a medida y tiendas online para negocios de toda Argentina. Lista en 7 días, dominio incluido y precio fijo. Desde $99.900.",
+        "description": "Diseño de páginas web a medida y tiendas online para negocios de toda Argentina. Lista en 7 días, dominio incluido y precio fijo. Desde $95.900 con 20% OFF hasta el 31/12.",
         "inLanguage": "es-AR",
         "isPartOf": {
           "@id": "https://logicawebs.com.ar/#website"
@@ -273,7 +273,7 @@
             "name": "¿Cuánto cuesta una página web para mi negocio?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Con LógIcA, una página web a medida arranca en $99.900 de entrada + $19.900 por mes (plan Presencia). Un sitio de hasta 5 páginas cuesta $179.900 + $34.900/mes (plan Negocio) y una tienda online con MercadoPago, $349.900 + $59.900/mes (plan Tienda). La cuota incluye hosting, seguridad, hasta 5 cambios por mes y soporte, y el dominio va incluido el primer año."
+              "text": "Con LógIcA, una página web a medida arranca en $119.900 de entrada + $23.900 por mes (plan Presencia). Un sitio de hasta 5 páginas cuesta $215.900 + $41.900/mes (plan Negocio) y una tienda online con MercadoPago, $419.900 + $71.900/mes (plan Tienda). Hasta el 31 de diciembre de 2026, todos los planes tienen 20% OFF. La cuota incluye hosting, seguridad, hasta 5 cambios por mes y soporte, y el dominio va incluido el primer año."
             }
           }
         ]
@@ -582,9 +582,12 @@
     /* Promo Navidad (se oculta sola el 1/1/2027) */
     .promo { background: var(--lime); border: var(--b); border-radius: 18px; padding: 14px 18px; margin-bottom: 26px; max-width: 760px; font-size: 17px; }
     .promo-hero { margin: 18px 0 14px; font-weight: 800; color: var(--lime); }
-    .price .lista { display: block; width: max-content; font-size: .5em; opacity: .6; font-weight: 700; margin-bottom: 2px; }
+    .price .off { display: inline-block; vertical-align: middle; font-size: .36em; font-weight: 800; background: var(--pink); color: var(--black); border: 2px solid var(--black); border-radius: 100px; padding: 3px 10px; margin: 0 0 4px 8px; }
+    .price .lista { display: inline-block; width: max-content; font-size: .5em; opacity: .6; font-weight: 700; margin-bottom: 2px; }
     .monthly .lista { font-size: .8em; opacity: .6; font-weight: 700; margin-right: 2px; }
     html.sin-promo .solo-promo { display: none !important; }
+    .post-promo { display: none; }
+    html.sin-promo .post-promo { display: inline; }
 
     /* Links a las páginas por rubro (debajo de Trabajos) */
     .por-rubro { margin-top: 34px; }
@@ -670,11 +673,11 @@
         <a href="#contacto" class="btn">Cotizar mi web →</a>
         <a href="#demo-chat" class="btn btn-w">Ver cómo funciona ↓</a>
       </div>
-      <p class="promo-hero solo-promo">🎄 Promo Navidad: contratando hasta el 31 de diciembre pagás los precios de 2026.</p>
+      <p class="promo-hero solo-promo">🎄 Promo Navidad: 20% OFF en todos los planes hasta el 31 de diciembre.</p>
       <div class="stats">
         <div class="stat"><b>5</b><span>proyectos online</span></div>
         <div class="stat"><b>7 días</b><span>tu web lista</span></div>
-        <div class="stat"><b>$99.900</b><span>para arrancar</span></div>
+        <div class="stat"><b><span class="solo-promo">$95.900</span><span class="post-promo">$119.900</span></b><span>para arrancar</span></div>
       </div>
     </div>
     <div class="chat-wrap" id="demo-chat">
@@ -824,19 +827,19 @@
 <!-- PRECIOS -->
 <section id="precios" style="padding-top:8px">
   <div class="wrap">
-    <h2 class="h2 rv">Desde $99.900 de entrada</h2>
+    <h2 class="h2 rv">Desde <span class="solo-promo">$95.900</span><span class="post-promo">$119.900</span> de entrada</h2>
     <p class="sub rv">Una entrada chica para arrancar y una cuota mensual con todo incluido: tu web online, cuidada y con soporte. Y si querés, tu asistente con IA.</p>
-    <div class="promo solo-promo rv"><strong>Promo Navidad:</strong> contratando hasta el <strong>31 de diciembre</strong>, pagás los precios de 2026, en la entrada y en la cuota. Desde el 1 de enero, los precios aumentan un 20%: te ahorrás ese aumento.</div>
+    <div class="promo solo-promo rv"><strong>🎄 Promo Navidad: 20% OFF</strong> en la entrada y en la cuota de todos los planes, contratando hasta el <strong>31 de diciembre</strong>.</div>
     <div class="anchor rv">
       <span class="mono">Para que compares</span>
-      <p>Una agencia cobra entre <s>$800.000 y $1.500.000</s> por un sitio para pymes, y el mantenimiento va aparte. Acá arrancás con <strong>menos de $180.000</strong>.</p>
+      <p>Una agencia cobra entre <s>$800.000 y $1.500.000</s> por un sitio para pymes, y el mantenimiento va aparte. Acá arrancás con <strong>menos de <span class="solo-promo">$180.000</span><span class="post-promo">$220.000</span></strong>.</p>
     </div>
     <div class="plans">
       <div class="card plan rv">
         <span class="mono">Para arrancar</span><h3>Presencia</h3>
         <p>Una página potente para que tu negocio exista en Google y te escriban por WhatsApp.</p>
-        <div class="price"><s class="lista solo-promo" aria-label="Precio desde enero: $119.900">$119.900</s> $99.900 <small>de entrada</small></div>
-        <div class="monthly">+ <s class="lista solo-promo" aria-label="Desde enero: $23.900">$23.900</s> $19.900<small>/mes · unos $660 por día</small></div>
+        <div class="price"><s class="lista solo-promo" aria-label="Precio de lista: $119.900">$119.900</s><span class="off solo-promo">20% OFF</span><br class="solo-promo"><span class="solo-promo">$95.900</span><span class="post-promo">$119.900</span> <small>de entrada</small></div>
+        <div class="monthly">+ <s class="lista solo-promo" aria-label="Precio de lista: $23.900">$23.900</s> <span class="solo-promo">$19.100</span><span class="post-promo">$23.900</span><small>/mes · <span class="solo-promo">unos $640 por día</span><span class="post-promo">unos $800 por día</span></small></div>
         <ul class="ticks"><li>1 página con hasta 6 secciones</li><li>Textos redactados por nosotros</li><li>Botón directo a WhatsApp</li><li>Aparece en Google</li><li>Tu dirección web incluida, sin trámites</li><li>Lista en 5 a 7 días</li></ul>
         <details class="incl"><summary>Ver todo lo que incluye</summary>
           <p class="mono">La entrada incluye</p>
@@ -849,8 +852,8 @@
         <span class="badge mono">El más elegido</span>
         <span class="mono">Sitio web completo</span><h3>Negocio</h3>
         <p>Tu web completa, con todo lo que tu negocio necesita para que te encuentren y te escriban.</p>
-        <div class="price"><s class="lista solo-promo" aria-label="Precio desde enero: $215.900">$215.900</s> $179.900 <small>de entrada</small></div>
-        <div class="monthly">+ <s class="lista solo-promo" aria-label="Desde enero: $41.900">$41.900</s> $34.900<small>/mes · unos $1.160 por día</small></div>
+        <div class="price"><s class="lista solo-promo" aria-label="Precio de lista: $215.900">$215.900</s><span class="off solo-promo">20% OFF</span><br class="solo-promo"><span class="solo-promo">$172.700</span><span class="post-promo">$215.900</span> <small>de entrada</small></div>
+        <div class="monthly">+ <s class="lista solo-promo" aria-label="Precio de lista: $41.900">$41.900</s> <span class="solo-promo">$33.500</span><span class="post-promo">$41.900</span><small>/mes · <span class="solo-promo">unos $1.120 por día</span><span class="post-promo">unos $1.400 por día</span></small></div>
         <ul class="ticks"><li>Hasta 5 páginas</li><li>Textos redactados por nosotros</li><li>Alta en Google Maps</li><li>Tu dirección .com incluida, sin trámites</li><li>Lista en 7 días</li></ul>
         <details class="incl"><summary>Ver todo lo que incluye</summary>
           <p class="mono">La entrada incluye</p>
@@ -861,8 +864,8 @@
       <div class="card plan dark rv">
         <span class="mono">Tienda online</span><h3>Tienda</h3>
         <p>Catálogo, carrito y cobro funcionando solos. Tu tienda vende aunque vos no estés. <a href="/tienda-online/" style="font-weight:800;text-decoration:underline">Ver cómo es →</a></p>
-        <div class="price"><s class="lista solo-promo" aria-label="Precio desde enero: $419.900">$419.900</s> $349.900 <small>de entrada</small></div>
-        <div class="monthly">+ <s class="lista solo-promo" aria-label="Desde enero: $71.900">$71.900</s> $59.900<small>/mes · menos de $2.000 por día</small></div>
+        <div class="price"><s class="lista solo-promo" aria-label="Precio de lista: $419.900">$419.900</s><span class="off solo-promo">20% OFF</span><br class="solo-promo"><span class="solo-promo">$335.900</span><span class="post-promo">$419.900</span> <small>de entrada</small></div>
+        <div class="monthly">+ <s class="lista solo-promo" aria-label="Precio de lista: $71.900">$71.900</s> <span class="solo-promo">$57.500</span><span class="post-promo">$71.900</span><small>/mes · <span class="solo-promo">menos de $2.000 por día</span><span class="post-promo">unos $2.400 por día</span></small></div>
         <ul class="ticks"><li>Carga inicial de 50 productos</li><li>Carrito + cobro con MercadoPago</li><li>Panel para productos y precios</li><li>Video tutorial del panel</li><li>Lista en 10 a 14 días</li></ul>
         <details class="incl"><summary>Ver todo lo que incluye</summary>
           <p class="mono">La entrada incluye</p>
@@ -968,7 +971,7 @@
       <details class="rv"><summary>¿Trabajás solo en Buenos Aires?</summary><p>Con todo el país. Trabajo <strong>100% remoto</strong>: todo el proceso se hace por WhatsApp y online.</p></details>
       <details class="rv"><summary>¿Qué es el asistente con IA y cuánto cuesta?</summary><p>Es un asistente con inteligencia artificial que responde a tus clientes las 24 horas, en tu web y en tu WhatsApp, con la información real de tu negocio: productos, precios, horarios y cómo comprar. Se suma a cualquier plan con un <strong>armado de $150.000</strong> por única vez y <strong>$20.000 por mes</strong> de mantenimiento. El uso de la IA lo pagás directo en tu propia cuenta, según lo que se use. En WhatsApp se cotiza aparte.</p></details>
       <details class="rv"><summary>¿También me pueden armar el Instagram?</summary><p>Sí, con el <strong>Plus Instagram</strong>, que se suma a cualquier plan: armamos o renovamos tu perfil con foto, bio con link a tu web, botón de WhatsApp, 6 publicaciones, 3 reels, destacados y una guía fácil para que lo manejes vos. Cuesta <strong>$69.900</strong> si lo sumás al contratar tu web, o $89.900 aparte.</p></details>
-      <details class="rv"><summary>¿Cuánto cuesta una página web para mi negocio?</summary><p>Con nosotros, una página web a medida arranca en <strong>$99.900 de entrada + $19.900 por mes</strong> (plan Presencia). Un sitio de hasta 5 páginas cuesta $179.900 + $34.900/mes (plan Negocio) y una tienda online con MercadoPago, $349.900 + $59.900/mes (plan Tienda). La cuota incluye el hosting, la seguridad, hasta 5 cambios por mes y soporte, y el dominio va incluido el primer año. ¿Querés comparar con otras opciones? Leé nuestra <a href="/cuanto-cuesta-una-pagina-web/" style="font-weight:800;text-decoration:underline">guía de precios de páginas web</a>.</p></details>
+      <details class="rv"><summary>¿Cuánto cuesta una página web para mi negocio?</summary><p>Con nosotros, una página web a medida arranca en <strong>$119.900 de entrada + $23.900 por mes</strong> (plan Presencia). Un sitio de hasta 5 páginas cuesta $215.900 + $41.900/mes (plan Negocio) y una tienda online con MercadoPago, $419.900 + $71.900/mes (plan Tienda).<span class="solo-promo"> Hasta el 31 de diciembre, todos con <strong>20% OFF</strong>: $95.900 + $19.100, $172.700 + $33.500 y $335.900 + $57.500.</span> La cuota incluye el hosting, la seguridad, hasta 5 cambios por mes y soporte, y el dominio va incluido el primer año. ¿Querés comparar con otras opciones? Leé nuestra <a href="/cuanto-cuesta-una-pagina-web/" style="font-weight:800;text-decoration:underline">guía de precios de páginas web</a>.</p></details>
     </div>
   </div>
 </section>
@@ -1008,7 +1011,7 @@
 
 <!-- Barra fija (celular) -->
 <div class="sticky-cta" id="stickyCta">
-  <div><small class="mono">Tu web profesional</small><strong>desde $99.900 + cuota</strong></div>
+  <div><small class="mono">Tu web profesional</small><strong>desde <span class="solo-promo">$95.900</span><span class="post-promo">$119.900</span> + cuota</strong></div>
   <a href="https://wa.me/5491127165767?text=Hola%21%20Vi%20tu%20portfolio%20y%20me%20interesa%20cotizar%20una%20web%20para%20mi%20negocio." target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-sm"><svg class="ico-wa" aria-hidden="true"><use href="#wa"/></svg>Cotizar</a>
 </div>
 <!-- WhatsApp flotante (escritorio) -->
